@@ -1,5 +1,7 @@
 # Vehicle Tracker — ESP32 + GPS + GSM
 
+[![Host tests](https://github.com/aigichana/vehicle-tracker/actions/workflows/host-tests.yml/badge.svg)](https://github.com/aigichana/vehicle-tracker/actions/workflows/host-tests.yml)
+
 Sends the vehicle's location by SMS, alerts the owner when it leaves an area,
 speeds, or is started or towed while parked, and can immobilize it, safely.
 It works with any phone, including basic feature phones.
